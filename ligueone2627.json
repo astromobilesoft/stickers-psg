@@ -3,12 +3,18 @@
    "ios_app_store_link":"",
    "sticker_packs":[
       {
+         "identifier":"ligueone2627f12",
+         "name":"vs Lorient",
+         "animated_sticker_pack":false,
+         "stickers":"15"
+      },
+      {
          "identifier":"ligueone2627f11",
          "name":"vs Nice",
          "animated_sticker_pack":false,
          "stickers":"18"
       },
-       {
+      {
          "identifier":"ligueone2627f10",
          "name":"vs Troyes",
          "animated_sticker_pack":false,
