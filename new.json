@@ -3,6 +3,18 @@
    "ios_app_store_link":"",
    "sticker_packs":[
       {
+         "identifier":"intercontinental2026w2",
+         "name":"Intercontinental Champion 2026 (1)",
+         "animated_sticker_pack":false,
+         "stickers":"23"
+      },    
+      {
+         "identifier":"intercontinental2026w2",
+         "name":"Intercontinental Champion 2026 (2)",
+         "animated_sticker_pack":false,
+         "stickers":"20"
+      },          
+      {
          "identifier":"ligueone2627f14",
          "name":"vs Paris FC",
          "animated_sticker_pack":false,
